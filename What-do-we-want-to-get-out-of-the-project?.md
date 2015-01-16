@@ -1,5 +1,6 @@
-Chris
+### Chris
 
-*Do some amazing testing (Cucumber)
-*Play with APIs, data and databases.
-*Play with data presentation
+* Get better at Agile process
+* Do some amazing testing (Cucumber)
+* Learn about APIs, data and databases.
+* Play with data presentation and user experience
