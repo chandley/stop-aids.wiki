@@ -1,1 +1,2 @@
-http://voteforpolicies.org.uk
+voteforpolicies.org.uk
+www.theyworkforyou.com
