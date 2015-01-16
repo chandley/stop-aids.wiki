@@ -5,14 +5,15 @@
 * I want to learn more about politics
 * So that I can make the world a better place
 
-Student looks at the website
+Student gets more engaged after looking at the site
 * sees some interesting questions and answers
+* wonders what her local candidate thinks on the issues
 * Enters her address
-* Gets filtered addresses for her local MP/candidates
-* Has something to talk about in the pub
+* Gets filtered Q&A for her local MP/candidates
+* Uses the information to get involved in a political discussion at the pub
 
 Student only wants to vote for candidate with right views
-* Searches for important questions
+* Searches for questions she cares deeply about
 * Learns something from available answers
 * Enters some additional questions
 * Gets a personal message when questions answered by her candidiate.
@@ -34,7 +35,9 @@ MP answers question
 MP prepares for hustings
 * On the way to a meeting with voters I'm quickly trying to prepare
 * I log onto the website and search for local questions 
-* Some of the questions come up at the meeting]
+* Some of the questions come up at the meeting
+* I do well in the debate, as I anticipate some questions, and other candidates answers
+
 
 
 
