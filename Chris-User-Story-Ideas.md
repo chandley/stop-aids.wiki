@@ -27,6 +27,7 @@ Student only wants to vote for candidate with right views
 
 MP answers question
 * I get a notification of interesting questions 
+* I notice the questions at the top of the list have been asked by lots of people
 * I answer a few of them quickly on my phone in a spare moment
 * I notice an answer is wrong and correct it
 * I submit the answers and get some useful feedback from voters
