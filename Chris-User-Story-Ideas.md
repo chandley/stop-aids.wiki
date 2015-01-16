@@ -25,13 +25,24 @@ Student only wants to vote for candidate with right views
 * I want to raise my profile with students
 * So that they vote for me and I get elected
 
-MP answers question
-* I get a notification of interesting questions 
+MP answers question by email
+* I get a notification of interesting questions by email
 * I notice the questions at the top of the list have been asked by lots of people
-* I answer a few of them quickly on my phone in a spare moment
+* I click on a link and answer a few of them quickly on my phone in a spare moment
 * I notice an answer is wrong and correct it
 * I submit the answers and get some useful feedback from voters
 * Students like me and I get more votes
+
+MP answers question from twitter
+* I get a tweet saying 100 people have asked a question
+* I reply quickly
+* The response is forwarded to all questioners
+
+MP follows twitter link to website
+* After replying to a popular question I notice a link at the end of the question
+* Clicking on the link takes me to a website with more popular questions
+* I answer a few more in otherwise dead time
+* I feel good at engaging with a number of youth voters, who are difficult to reach by conventional means.
 
 MP makes it easier to compare him to other candidiates
 * I search to see which questions have been answered by other candidates in my constituency
