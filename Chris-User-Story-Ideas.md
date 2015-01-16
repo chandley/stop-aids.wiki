@@ -36,8 +36,7 @@ MP prepares for hustings
 * On the way to a meeting with voters I'm quickly trying to prepare
 * I log onto the website and search for local questions 
 * Some of the questions come up at the meeting
-* I do well in the debate, as I anticipate some questions, and other candidates answers
-
+* I do well in the debate, as I am prepared
 
 
 
