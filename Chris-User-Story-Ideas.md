@@ -33,6 +33,11 @@ MP answers question
 * I submit the answers and get some useful feedback from voters
 * Students like me and I get more votes
 
+MP makes it easier to compare him to other candidiates
+* I search to see which questions have been answered by other candidates in my constituency
+* I answer these questions
+* I feel good that students know my position on important issues
+
 MP prepares for hustings
 * On the way to a meeting with voters I'm quickly trying to prepare
 * I log onto the website and search for local questions 
