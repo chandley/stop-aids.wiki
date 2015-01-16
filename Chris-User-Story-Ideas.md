@@ -1,6 +1,6 @@
 16th Jan
 
-==Student
+### Student
 * As a curious student
 * I want to learn more about politics
 * So that I can make the world a better place
@@ -19,7 +19,7 @@ Student only wants to vote for candidate with right views
 * Decides she can will vote for candidate - sends a message to this effect
 * Student and candidate both feel happy
 
-==MP
+### MP
 * As a candidate in an election
 * I want to raise my profile with students
 * So that they vote for me and I get elected
@@ -36,8 +36,6 @@ MP prepares for hustings
 * I log onto the website and search for local questions 
 * Some of the questions come up at the meeting]
 
-
-* 
 
 
 
