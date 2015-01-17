@@ -20,6 +20,12 @@ Student only wants to vote for candidate with right views
 * Decides she can will vote for candidate - sends a message to this effect
 * Student and candidate both feel happy
 
+Student is interested in which candidates answer questions quickly
+* Student asks some questions
+* Later questions are put to candidates by twitter
+* Some candidates answer quickly, others slowly
+* Speed of response is reported back to student
+
 ### MP
 * As a candidate in an election
 * I want to raise my profile with students
