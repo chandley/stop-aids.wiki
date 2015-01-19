@@ -1,6 +1,13 @@
 16th Jan
 
+### Admin
+
 ### Student
+
+polical students
+partly engaged
+unengaged
+
 * As a curious student
 * I want to learn more about politics
 * So that I can make the world a better place
