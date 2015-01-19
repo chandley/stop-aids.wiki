@@ -61,6 +61,16 @@ Scenario: Get notified of new response
 * When the candidate answers my question
 * Then I should get a message from the system
 
+Scenario: Get notified on Twitter
+* Given that my question has been answered
+* When I check my twitter
+* I should see the answer
+
+Scenario: Start a dialog
+* Given I can see the answer on my twitter feed
+* When I respond
+* I should be able to have a dialog with the PPC
+
 ## Candidate
 
 * In order to get more votes
