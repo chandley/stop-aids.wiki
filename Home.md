@@ -20,3 +20,16 @@ Concentrate on storyboarding the user experience and workthrough - useful to spl
 Technically worth looking at parts that require validation
 * are students interested in talking to candidates?
 * any technology bottlenecks?
+
+20th
+
+setup sinatra server to show static API pages for comment
+setup rails project
+Tested Twitter gem
+
+21st
+solved problem of javascript not being able to access APIs
+started work on candidate list
+Added answers to API server
+
+22nd
